@@ -1,0 +1,6 @@
+{
+  "name": "BookLoop",
+  "description": "Give Books Another Story. Buy, sell, and reuse pre-loved books with platform-managed delivery and Cash or GPay/UPI payment at delivery.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
